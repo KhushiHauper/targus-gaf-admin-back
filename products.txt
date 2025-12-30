@@ -1,0 +1,63 @@
+Model: 118089360, Brand:ASUS, Title: ASUS Zenbook Duo UX8406MA-PZ026W Intel Core Ultra 9 185H Hybrid (2-in-1) 35.6 cm (14") Touchscreen 3K 32 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Grey
+Model: 118287656, Brand:ASUS, Title: ASUS Zenbook Duo UX8406MA-PZ026W Intel Core Ultra 9 185H Laptop 35.6 cm (14") Touchscreen 3K 32 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Grey
+Model: 112157681, Brand:ASUS, Title: ASUS Zenbook Pro 14 OLED UX6404VV-P4046W Intel® Core™ i9 i9-13900H Laptop 36.8 cm (14.5") 2.8K 32 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 112121728, Brand:ASUS, Title: ASUS Zenbook Pro 14 OLED UX6404VV-P4046W Intel® Core™ i9 i9-13900H Laptop 36.8 cm (14.5") 2.8K 32 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 94890681, Brand:HP, Title: HP EliteBook x360 1030 G8 Intel® Core™ i7 i7-1165G7 Hybrid (2-in-1) 33.8 cm (13.3") Touchscreen Full HD 16 GB LPDDR4x-SDRAM 512 GB SSD Wi-Fi 6 (802.11ax) Windows 10 Pro Silver
+Model: 118289592, Brand:ASUS, Title: ASUS Zenbook S 13 OLED UX5304MA-NQ039W Intel Core Ultra 7 155U Laptop 33.8 cm (13.3") 3K 32 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Grey
+Model: 120564296, Brand:ASUS, Title: ASUS Zenbook 14 OLED UX3405MA-PP156W Intel Core Ultra 7 155H Laptop 35.6 cm (14") Touchscreen 3K 32 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Blue
+Model: 120099461, Brand:ASUS, Title: ASUS Zenbook 14 OLED UM3406HA-QD122W AMD Ryzen™ 7 8840HS Laptop 35.6 cm (14") Full HD 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 120234574, Brand:ASUS, Title: ASUS Zenbook 14 OLED UM3406HA-QD051W AMD Ryzen™ 7 8840HS Laptop 35.6 cm (14") Full HD 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 119947809, Brand:ASUS, Title: ASUS Zenbook 14 OLED UM3406HA-QD051W AMD Ryzen™ 7 8840HS Laptop 35.6 cm (14") Full HD 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 89812329, Brand:HP, Title: HP EliteBook 840 G7 Intel® Core™ i5 i5-10210U Laptop 35.6 cm (14") Full HD 8 GB DDR4-SDRAM 256 GB SSD Wi-Fi 6 (802.11ax) FreeDOS Silver
+Model: 119947815, Brand:ASUS, Title: ASUS Vivobook S 16 OLED S5606MA-MX008W Intel Core Ultra 7 155H Laptop 40.6 cm (16") 3.2K 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Blue
+Model: 120234575, Brand:ASUS, Title: ASUS Vivobook S 15 S5507QA-MA006W Qualcomm Snapdragon X1E-78-100 Laptop 39.6 cm (15.6") 3K 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 7 (802.11be) Windows 11 Home Silver
+Model: 119947814, Brand:ASUS, Title: ASUS Vivobook S 15 S5507QA-MA006W Qualcomm Snapdragon X1E-78-100 Laptop 39.6 cm (15.6") 3K 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 7 (802.11be) Windows 11 Home Silver
+Model: 118287970, Brand:ASUS, Title: ASUS Vivobook Pro 15 OLED N6506MV-MA088W Intel Core Ultra 9 185H Laptop 39.6 cm (15.6") 3K 24 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 118287939, Brand:ASUS, Title: ASUS Vivobook Pro 15 OLED N6506MV-MA076W Intel Core Ultra 9 185H Laptop 39.6 cm (15.6") 3K 24 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 118287938, Brand:ASUS, Title: ASUS Vivobook Pro 15 OLED N6506MV-MA043W Intel Core Ultra 9 185H Laptop 39.6 cm (15.6") 3K 24 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 118089353, Brand:ASUS, Title: ASUS Vivobook Pro 15 OLED N6506MV-MA043W Intel Core Ultra 9 185H Laptop 39.6 cm (15.6") 3K 24 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 120096965, Brand:ASUS, Title: ASUS Vivobook S 15 OLED M5506NA-MA056W AMD Ryzen™ 5 7535H Laptop 39.6 cm (15.6") 3K 16 GB LPDDR5-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 118564096, Brand:ASUS, Title: ASUS Vivobook S 15 OLED M5506NA-MA006W AMD Ryzen™ 5 7535H Laptop 39.6 cm (15.6") 3K 16 GB LPDDR5-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 118089360, Brand:ASUS, Title: ASUS Zenbook Duo UX8406MA-PZ026W Intel Core Ultra 9 185H Hybrid (2-in-1) 35.6 cm (14") Touchscreen 3K 32 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Grey
+Model: 118287656, Brand:ASUS, Title: ASUS Zenbook Duo UX8406MA-PZ026W Intel Core Ultra 9 185H Laptop 35.6 cm (14") Touchscreen 3K 32 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Grey
+Model: 112157681, Brand:ASUS, Title: ASUS Zenbook Pro 14 OLED UX6404VV-P4046W Intel® Core™ i9 i9-13900H Laptop 36.8 cm (14.5") 2.8K 32 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 112121728, Brand:ASUS, Title: ASUS Zenbook Pro 14 OLED UX6404VV-P4046W Intel® Core™ i9 i9-13900H Laptop 36.8 cm (14.5") 2.8K 32 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 94890681, Brand:HP, Title: HP EliteBook x360 1030 G8 Intel® Core™ i7 i7-1165G7 Hybrid (2-in-1) 33.8 cm (13.3") Touchscreen Full HD 16 GB LPDDR4x-SDRAM 512 GB SSD Wi-Fi 6 (802.11ax) Windows 10 Pro Silver
+Model: 118289592, Brand:ASUS, Title: ASUS Zenbook S 13 OLED UX5304MA-NQ039W Intel Core Ultra 7 155U Laptop 33.8 cm (13.3") 3K 32 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Grey
+Model: 120564296, Brand:ASUS, Title: ASUS Zenbook 14 OLED UX3405MA-PP156W Intel Core Ultra 7 155H Laptop 35.6 cm (14") Touchscreen 3K 32 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Blue
+Model: 120099461, Brand:ASUS, Title: ASUS Zenbook 14 OLED UM3406HA-QD122W AMD Ryzen™ 7 8840HS Laptop 35.6 cm (14") Full HD 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 120234574, Brand:ASUS, Title: ASUS Zenbook 14 OLED UM3406HA-QD051W AMD Ryzen™ 7 8840HS Laptop 35.6 cm (14") Full HD 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 119947809, Brand:ASUS, Title: ASUS Zenbook 14 OLED UM3406HA-QD051W AMD Ryzen™ 7 8840HS Laptop 35.6 cm (14") Full HD 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 89812329, Brand:HP, Title: HP EliteBook 840 G7 Intel® Core™ i5 i5-10210U Laptop 35.6 cm (14") Full HD 8 GB DDR4-SDRAM 256 GB SSD Wi-Fi 6 (802.11ax) FreeDOS Silver
+Model: 119947815, Brand:ASUS, Title: ASUS Vivobook S 16 OLED S5606MA-MX008W Intel Core Ultra 7 155H Laptop 40.6 cm (16") 3.2K 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Blue
+Model: 120234575, Brand:ASUS, Title: ASUS Vivobook S 15 S5507QA-MA006W Qualcomm Snapdragon X1E-78-100 Laptop 39.6 cm (15.6") 3K 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 7 (802.11be) Windows 11 Home Silver
+Model: 119947814, Brand:ASUS, Title: ASUS Vivobook S 15 S5507QA-MA006W Qualcomm Snapdragon X1E-78-100 Laptop 39.6 cm (15.6") 3K 16 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 7 (802.11be) Windows 11 Home Silver
+Model: 118287970, Brand:ASUS, Title: ASUS Vivobook Pro 15 OLED N6506MV-MA088W Intel Core Ultra 9 185H Laptop 39.6 cm (15.6") 3K 24 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 118287939, Brand:ASUS, Title: ASUS Vivobook Pro 15 OLED N6506MV-MA076W Intel Core Ultra 9 185H Laptop 39.6 cm (15.6") 3K 24 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 118287938, Brand:ASUS, Title: ASUS Vivobook Pro 15 OLED N6506MV-MA043W Intel Core Ultra 9 185H Laptop 39.6 cm (15.6") 3K 24 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 118089353, Brand:ASUS, Title: ASUS Vivobook Pro 15 OLED N6506MV-MA043W Intel Core Ultra 9 185H Laptop 39.6 cm (15.6") 3K 24 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 120096965, Brand:ASUS, Title: ASUS Vivobook S 15 OLED M5506NA-MA056W AMD Ryzen™ 5 7535H Laptop 39.6 cm (15.6") 3K 16 GB LPDDR5-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 118564096, Brand:ASUS, Title: ASUS Vivobook S 15 OLED M5506NA-MA006W AMD Ryzen™ 5 7535H Laptop 39.6 cm (15.6") 3K 16 GB LPDDR5-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Silver
+Model: 118089360, Brand:ASUS, Title: ASUS Zenbook Duo UX8406MA-PZ026W Intel Core Ultra 9 185H Hybrid (2-in-1) 35.6 cm (14") Touchscreen 3K 32 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Grey
+Model: 118287656, Brand:ASUS, Title: ASUS Zenbook Duo UX8406MA-PZ026W Intel Core Ultra 9 185H Laptop 35.6 cm (14") Touchscreen 3K 32 GB LPDDR5x-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Home Grey
+Model: 112157681, Brand:ASUS, Title: ASUS Zenbook Pro 14 OLED UX6404VV-P4046W Intel® Core™ i9 i9-13900H Laptop 36.8 cm (14.5") 2.8K 32 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 112121728, Brand:ASUS, Title: ASUS Zenbook Pro 14 OLED UX6404VV-P4046W Intel® Core™ i9 i9-13900H Laptop 36.8 cm (14.5") 2.8K 32 GB DDR5-SDRAM 1 TB SSD NVIDIA GeForce RTX 4060 Wi-Fi 6E (802.11ax) Windows 11 Home Black
+Model: 117974440, Brand:HP, Title: HP EliteBook 840 G9 Intel® Core™ i7 i7-1255U Laptop 35.6 cm (14") WUXGA 16 GB DDR5-SDRAM 512 GB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 117982652, Brand:HP, Title: HP ProBook 450 G9 Intel® Core™ i5 i5-1235U Laptop 39.6 cm (15.6") Full HD 8 GB DDR4-SDRAM 256 GB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 117982789, Brand:HP, Title: HP ProBook 440 G9 Intel® Core™ i5 i5-1235U Laptop 35.6 cm (14") Full HD 8 GB DDR4-SDRAM 256 GB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 114201069, Brand:HP, Title: HP EliteBook 865 16 G10 AMD Ryzen™ 5 7540U Laptop 40.6 cm (16") WUXGA 16 GB DDR5-SDRAM 256 GB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 111147914, Brand:HP, Title: HP ZBook Power 15.6 G10 Intel® Core™ i9 i9-13900H Mobile workstation 39.6 cm (15.6") Quad HD 32 GB DDR5-SDRAM 1 TB SSD NVIDIA Quadro RTX 3000 Wi-Fi 6E (802.11ax) Windows 11 Pro Grey
+Model: 106754946, Brand:HP, Title: HP Chromebook Elite c640 G3 Intel® Core™ i5 i5-1245U 35.6 cm (14") Full HD 8 GB LPDDR4x-SDRAM 256 GB SSD Wi-Fi 6 (802.11ax) ChromeOS Silver
+Model: 110625990, Brand:HP, Title: HP ZBook Fury 16 G10 Intel® Core™ i9 i9-13950HX Mobile workstation 40.6 cm (16") WQUXGA 64 GB DDR5-SDRAM 2.51 TB SSD NVIDIA RTX 4000 Ada Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 111801350, Brand:HP, Title: HP ZBook Fury 16 G10 Intel® Core™ i9 i9-13950HX Mobile workstation 40.6 cm (16") WUXGA 64 GB DDR5-SDRAM 1 TB SSD NVIDIA Quadro RTX 5000 Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 111147894, Brand:HP, Title: HP ZBook Studio 16 G10 Intel® Core™ i9 i9-13900H Mobile workstation 40.6 cm (16") WUXGA 32 GB DDR5-SDRAM 1 TB SSD NVIDIA Quadro RTX 3000 Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 110625989, Brand:HP, Title: HP ZBook Fury 16 G10 Intel® Core™ i9 i9-13950HX Mobile workstation 40.6 cm (16") WUXGA 32 GB DDR5-SDRAM 1 TB SSD NVIDIA RTX 4000 Ada Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 111801347, Brand:HP, Title: HP ZBook Fury 16 G10 Intel® Core™ i7 i7-13700HX Mobile workstation 40.6 cm (16") WUXGA 32 GB DDR5-SDRAM 1 TB SSD NVIDIA RTX A2000 Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 109647919, Brand:HP, Title: HP EliteBook 840 14 G10 Intel® Core™ i7 i7-1360P Laptop 35.6 cm (14") WUXGA 16 GB DDR5-SDRAM 512 GB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 109647920, Brand:HP, Title: HP EliteBook 840 14 G10 Intel® Core™ i7 i7-1360P Laptop 35.6 cm (14") WUXGA 16 GB DDR5-SDRAM 512 GB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 109866258, Brand:HP, Title: HP EliteBook 840 14 G10 Intel® Core™ i7 i7-1360P Laptop 35.6 cm (14") WUXGA 16 GB DDR5-SDRAM 512 GB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 120398962, Brand:HP, Title: HP ProBook 460 G11 Intel Core Ultra 5 125U Laptop 40.6 cm (16") WUXGA 16 GB DDR5-SDRAM 512 GB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 121533319, Brand:HP, Title: HP ProBook 440 G11 Intel Core Ultra 5 125U Laptop 35.6 cm (14") WUXGA 16 GB DDR5-SDRAM 512 GB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 117667339, Brand:HP, Title: HP Dragonfly 13.5 G4 Intel® Core™ i7 i7-1355U Laptop 34.3 cm (13.5") Touchscreen WUXGA+ 32 GB LPDDR5-SDRAM 512 GB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Blue
+Model: 120315047, Brand:HP, Title: HP Elite x360 1040 G11 Intel Core Ultra 7 155H Hybrid (2-in-1) 35.6 cm (14") Touchscreen WUXGA 32 GB LPDDR5x-SDRAM 512 GB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Silver
+Model: 116470495, Brand:HP, Title: HP Dragonfly 13.5 G4 Intel® Core™ i7 i7-1355U Laptop 34.3 cm (13.5") Touchscreen WUXGA+ 16 GB LPDDR5-SDRAM 1 TB SSD Wi-Fi 6E (802.11ax) Windows 11 Pro Blue

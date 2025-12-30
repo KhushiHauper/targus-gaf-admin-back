@@ -1,0 +1,101 @@
+{
+  "modules": [
+    {
+      "url": "/dashboard",
+      "name": "dashboard",
+      "activities": [
+        "dashboard"
+      ]
+    },
+    {
+      "url": "/auth",
+      "name": "auth",
+      "activities": [
+        "add",
+        "delete",
+        "view"
+      ]
+    },
+    {
+      "url": "/demo",
+      "name": "demo",
+      "activities": [
+        "add",
+        "delete",
+        "view"
+      ]
+    },
+    {
+      "url": "/users",
+      "name": "users",
+      "activities": [
+        "add",
+        "delete",
+        "view"
+      ]
+    },
+    {
+      "url": "/usermanagement",
+      "name": "usermanagement",
+      "activities": [
+        "add",
+        "delete",
+        "view"
+      ]
+    },
+    {
+      "url": "/translations",
+      "name": "translations",
+      "activities": [
+        "add",
+        "delete",
+        "view"
+      ]
+    },
+    {
+      "url": "/languages",
+      "name": "languages",
+      "activities": [
+        "add",
+        "delete",
+        "view"
+      ]
+    },
+    {
+      "url": "/adduser",
+      "name": "adduser",
+      "activities": [
+        "add",
+        "delete",
+        "view"
+      ]
+    },
+    {
+      "url": "/edituser",
+      "name": "edituser",
+      "activities": [
+        "add",
+        "delete",
+        "view"
+      ]
+    },
+    {
+      "url": "/region",
+      "name": "region",
+      "activities": [
+        "add",
+        "edit",
+        "delete"
+      ]
+    },
+    {
+      "url": "/unit",
+      "name": "unit",
+      "activities": [
+        "add",
+        "edit",
+        "delete"
+      ]
+    }
+  ]
+}
